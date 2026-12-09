@@ -9,7 +9,7 @@ on:
       - '14.25/**'
       - '15.20/**'
       - '16.16/**'
-      - '17.11/**'
+      - '17.12/**'
       - '18.6/**'
   schedule:
     - cron: '0 1 * * 6'
@@ -22,7 +22,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        version: [14.25-trixie, 15.20-trixie, 16.16-trixie, 17.11-trixie, 18.6-trixie]
+        version: [14.25-trixie, 15.20-trixie, 16.16-trixie, 17.12-trixie, 18.6-trixie]
         include:
           - version: 14.25-trixie
             docker-context: 14.25/debian/default
@@ -39,11 +39,11 @@ jobs:
             docker-tags: |
               nicoherbigde/postgresql:16.16
               nicoherbigde/postgresql:16.16-trixie
-          - version: 17.11-trixie
-            docker-context: 17.11/debian/default
+          - version: 17.12-trixie
+            docker-context: 17.12/debian/default
             docker-tags: |
-              nicoherbigde/postgresql:17.11
-              nicoherbigde/postgresql:17.11-trixie
+              nicoherbigde/postgresql:17.12
+              nicoherbigde/postgresql:17.12-trixie
           - version: 18.6-trixie
             docker-context: 18.6/debian/default
             docker-tags: |
