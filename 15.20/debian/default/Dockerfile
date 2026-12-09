@@ -1,4 +1,4 @@
-FROM postgres:15.19-trixie
+FROM postgres:15.20-trixie
 
 LABEL maintainer="Nico Herbig <nico@nicoherbig.io>"
 

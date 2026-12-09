@@ -7,7 +7,7 @@
  * [`18.6`, `18.6-trixie`](https://github.com/nicoherbigio/docker-postgresql/blob/main/18.6/debian/default/Dockerfile)
  * [`17.11`, `17.11-trixie`](https://github.com/nicoherbigio/docker-postgresql/blob/main/17.11/debian/default/Dockerfile)
  * [`16.15`, `16.15-trixie`](https://github.com/nicoherbigio/docker-postgresql/blob/main/16.15/debian/default/Dockerfile)
- * [`15.19`, `15.19-trixie`](https://github.com/nicoherbigio/docker-postgresql/blob/main/15.19/debian/default/Dockerfile)
+ * [`15.20`, `15.20-trixie`](https://github.com/nicoherbigio/docker-postgresql/blob/main/15.20/debian/default/Dockerfile)
  * [`14.25`, `14.25-trixie`](https://github.com/nicoherbigio/docker-postgresql/blob/main/14.25/debian/default/Dockerfile)
 
 ## How to get this image
