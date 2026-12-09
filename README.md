@@ -4,6 +4,7 @@
 
 ## Supported tags and respective `Dockerfile` links
 
+ * [`19.0`, `19.0-trixie`](https://github.com/nicoherbigio/docker-postgresql/blob/main/19.0/debian/default/Dockerfile)
  * [`18.7`, `18.7-trixie`](https://github.com/nicoherbigio/docker-postgresql/blob/main/18.7/debian/default/Dockerfile)
  * [`17.12`, `17.12-trixie`](https://github.com/nicoherbigio/docker-postgresql/blob/main/17.12/debian/default/Dockerfile)
  * [`16.16`, `16.16-trixie`](https://github.com/nicoherbigio/docker-postgresql/blob/main/16.16/debian/default/Dockerfile)

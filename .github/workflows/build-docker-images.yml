@@ -11,6 +11,7 @@ on:
       - '16.16/**'
       - '17.12/**'
       - '18.7/**'
+      - '19.0/**'
   schedule:
     - cron: '0 1 * * 6'
   workflow_dispatch:
@@ -22,7 +23,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        version: [14.25-trixie, 15.20-trixie, 16.16-trixie, 17.12-trixie, 18.7-trixie]
+        version: [14.25-trixie, 15.20-trixie, 16.16-trixie, 17.12-trixie, 18.7-trixie, 19.0-trixie]
         include:
           - version: 14.25-trixie
             docker-context: 14.25/debian/default
@@ -49,6 +50,11 @@ jobs:
             docker-tags: |
               nicoherbigde/postgresql:18.7
               nicoherbigde/postgresql:18.7-trixie
+          - version: 19.0-trixie
+            docker-context: 19.0/debian/default
+            docker-tags: |
+              nicoherbigde/postgresql:19.0
+              nicoherbigde/postgresql:19.0-trixie
 
     steps:
       - name: Checkout Git Repository
