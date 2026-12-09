@@ -6,7 +6,6 @@ on:
       - main
     paths:
       - '.github/workflows/**'
-      - '14.25/**'
       - '15.20/**'
       - '16.16/**'
       - '17.12/**'
@@ -23,13 +22,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        version: [14.25-trixie, 15.20-trixie, 16.16-trixie, 17.12-trixie, 18.7-trixie, 19.0-trixie]
+        version: [15.20-trixie, 16.16-trixie, 17.12-trixie, 18.7-trixie, 19.0-trixie]
         include:
-          - version: 14.25-trixie
-            docker-context: 14.25/debian/default
-            docker-tags: |
-              nicoherbigde/postgresql:14.25
-              nicoherbigde/postgresql:14.25-trixie
           - version: 15.20-trixie
             docker-context: 15.20/debian/default
             docker-tags: |
